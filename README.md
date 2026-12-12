@@ -41,3 +41,4 @@ Deploy the generated `dist/` directory to any static host (Cloudflare Pages, Git
 - This is intentionally static-first. Do not add a database, API server, authentication, or message queue to a portfolio unless a real feature requires one.
 - Technology tags are descriptive, not skill ratings. Rust and AI infrastructure are identified as learning/exploration areas rather than professional claims.
 # guru-portfolio
+# guru-portfolio
